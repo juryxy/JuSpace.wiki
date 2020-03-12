@@ -15,4 +15,7 @@ The analysis workflow starts with the user selecting imaging data to correlate w
 (6) Computes pair-wise differences between list 1 and list 2
 (7) Computes leave-one-out z-scores maps for each file in list 1 relative to other files in list 1
 
-Further, the analysis type is selected (Pearson correlation, Spearman correlation or multiple linear regression). PET maps can be selected by clicking on the respective name (multiple selection option is supported, i.e. hold control button during selection on a Windows machine). The currently available PET receptor maps are listed in Table 1. The saving directory has to be specified using the “Save directory” button. The “Compute” button initiates the computation by calling the function “compute_DomainGauges” with the above parameters.
+Further, the analysis type is selected: Pearson correlation, Spearman correlation or multiple linear regression. 
+PET maps can be selected by clicking on the respective name (multiple selection option is supported, i.e. hold control button during selection on a Windows machine). 
+The saving directory has to be specified using the “Save directory” button. 
+The “Compute” button initiates the computation by calling the function “compute_DomainGauges” with the above parameters.
