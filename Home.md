@@ -1,6 +1,7 @@
 Welcome to the JuSpace wiki!
 
 JuSpace userface is started by calling JuSpace in the Matlab command window.
+![](https://github.com/juryxy/JuSpace/blob/master/Figure1_JuSpace.png)
 
 Workflow
 
