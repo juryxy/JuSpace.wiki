@@ -1,9 +1,11 @@
-Welcome to the JuSpace wiki!
+# Welcome to the JuSpace wiki!
 
 JuSpace is a Matlab based toolbox allowing for spatial correlation of various imaging modalities (i.e. functional and resting state fMRI derived maps) with positron emission tomography derived receptor patterns.
 
 JuSpace userface is started by calling JuSpace in the Matlab command window.
 
+
+# Workflow
 
 The analysis workflow starts with the user selecting imaging data to correlate with provided PET maps. Either data for a single modality (files 1 only) or data to generate a contrast between conditions (files 1 and files 2, i.e. patients vs. healthy controls or pre- vs. post-treatment data). The pre-selected atlas is the neuromorphometrics atlas included in SPM12 excluding white matter and cerebrospinal fluid regions (Friston et al., 1994). The atlas probability tissue labels were derived from the ``MICCAI 2012 Grand Challenge and Workshop on Multi-Atlas Labeling'' (https://masi.vuse.vanderbilt.edu/workshop2012/index.php/Challenge_Details).  The atlas can be changed to any custom atlas using the “Select atlas” button.  Next, the computing option is selected. Currently available options are: 
 
