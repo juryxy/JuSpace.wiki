@@ -3,7 +3,7 @@
 JuSpace is a Matlab based toolbox allowing for spatial correlation of various imaging modalities (i.e. functional and resting state fMRI derived maps) with positron emission tomography derived receptor patterns.
 
 JuSpace userface is started by calling JuSpace in the Matlab command window.
-
+![](https://github.com/juryxy/JuSpace/blob/master/Figure1_JuSpace.png)
 
 # Workflow
 
