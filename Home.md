@@ -24,6 +24,9 @@ The analysis workflow starts with the user selecting imaging data to correlate w
 
 (7) Computes leave-one-out z-scores maps for each file in files 1 relative to other files in files 1
 
+(8) Files 1 each image (extracts mean value per atlas region for each file from files 1) and tests the obtained correlation distribution from all files against null distribution
+
+
 Further, the analysis type is selected (Pearson correlation, Spearman correlation or multiple linear regression). PET maps can be selected by clicking on the respective name (multiple selection option is supported, i.e. hold control button during selection on a Windows machine). The currently available PET receptor maps are listed in Table 1. The saving directory has to be specified using the “Save directory” button. The “Compute” button initiates the computation by calling the function “compute_DomainGauges” with the above parameters.
 
 Please cite the respective sources (s. source information document included with the toolbox) if you use any of the provided PET and SPECT maps.
